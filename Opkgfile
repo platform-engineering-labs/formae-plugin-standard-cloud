@@ -15,7 +15,7 @@ publisher   = read("env:OPS_PUBLISHER")
 originator  = read("env:OPS_ORIGINATOR")
 license     = "FSL-1.1-ALv2"
 summary     = "Curated formae plugin set for hosted installations"
-description = "Metapackage that pulls in the plugin set available on hosted formae installations (aws, azure, gcp, k8s, auth-basic)."
+description = "Metapackage that pulls in the plugin set available on hosted formae installations (aws, azure, gcp, k8s, auth-basic, oidc, fai-credential-broker)."
 
 requirements = new Listing<requirement.Requirement> {
   new { name = "formae"     method = "depends" operator = "GTE" version = semver.Version("0.90.2") }
@@ -24,6 +24,8 @@ requirements = new Listing<requirement.Requirement> {
   new { name = "gcp"        method = "depends" operator = "EQ" version = semver.Version("0.1.20") }
   new { name = "k8s"        method = "depends" operator = "EQ" version = semver.Version("0.1.14") }
   new { name = "auth-basic" method = "depends" operator = "EQ" version = semver.Version("0.1.0") }
+  new { name = "oidc"                  method = "depends" operator = "EQ" version = semver.Version("0.1.0") }
+  new { name = "fai-credential-broker" method = "depends" operator = "EQ" version = semver.Version("0.1.0") }
 }
 
 metadata {

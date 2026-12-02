@@ -12,6 +12,11 @@ the formae agent.
 
 Requires formae >= 0.90.2.
 
+### Added
+
+- The bundle now includes the two authentication plugins every hosted
+  installation loads: oidc 0.1.0 and fai-credential-broker 0.1.0.
+
 ### Changed
 
 - Member pins move to the latest stable releases: AWS 0.1.21, Azure 0.1.16,
