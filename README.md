@@ -7,11 +7,13 @@ Orbital metapackage naming the set of [formae](https://github.com/platform-engin
 - [gcp](https://github.com/platform-engineering-labs/formae-plugin-gcp)
 - [kubernetes](https://github.com/platform-engineering-labs/formae-plugin-kubernetes)
 - [auth-basic](https://github.com/platform-engineering-labs/formae-plugin-auth-basic)
+- oidc
+- fai-credential-broker
 
 ## Why this exists next to `standard`
 
-This bundle includes AWS, Azure, GCP, Kubernetes and auth-basic, and requires
-formae 0.90.2 or later. Kubernetes OIDC identity is configured by the hosted
+This bundle includes AWS, Azure, GCP, Kubernetes, auth-basic, oidc and
+fai-credential-broker, and requires formae 0.90.2 or later. Kubernetes OIDC identity is configured by the hosted
 installation and requires explicit access grants in each cluster; installing
 this bundle does not create or grant that access. The self-hosted
 [`standard`](https://github.com/platform-engineering-labs/formae-plugin-standard)

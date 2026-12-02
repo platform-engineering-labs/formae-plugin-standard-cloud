@@ -8,6 +8,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Install with `sudo formae plugin install standard-cloud` on the host that runs
 the formae agent.
 
+## [0.1.4]
+
+Requires formae >= 0.90.2.
+
+### Added
+
+- The bundle now includes the two authentication plugins every hosted
+  installation loads: oidc 0.1.0 and fai-credential-broker 0.1.0.
+
+### Changed
+
+- Member pins move to the latest stable releases: AWS 0.1.21, Azure 0.1.16,
+  GCP 0.1.20, and Kubernetes 0.1.14. auth-basic stays at 0.1.0.
+
 ## [0.1.2]
 
 Requires formae >= 0.90.2.
