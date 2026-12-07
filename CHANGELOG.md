@@ -8,6 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Install with `sudo formae plugin install standard-cloud` on the host that runs
 the formae agent.
 
+## [0.1.5]
+
+Requires formae >= 0.90.2.
+
+### Changed
+
+- The AWS pin moves to 0.1.22, which lets an `AWS::ECS::Service` with a
+  deployment circuit breaker be read back again now that AWS returns the
+  breaker's threshold and reset fields. The other members are unchanged.
+
 ## [0.1.4]
 
 Requires formae >= 0.90.2.
